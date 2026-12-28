@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/avakamitesh/c-c-library/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/avakamitesh/c-c-library/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/avakamitesh/c-c-library/tree/master/0680-valid-palindrome-ii) |
+| [0876-middle-of-the-linked-list](https://github.com/avakamitesh/c-c-library/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/avakamitesh/c-c-library/tree/master/0977-squares-of-a-sorted-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/avakamitesh/c-c-library/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/avakamitesh/c-c-library/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -331,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/avakamitesh/c-c-library/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/avakamitesh/c-c-library/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/avakamitesh/c-c-library/tree/master/0206-reverse-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/avakamitesh/c-c-library/tree/master/0876-middle-of-the-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/avakamitesh/c-c-library/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Breadth-First Search
 |  |
