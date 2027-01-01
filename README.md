@@ -359,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/avakamitesh/c-c-library/tree/master/0033-search-in-rotated-sorted-array) |
+| [0278-first-bad-version](https://github.com/avakamitesh/c-c-library/tree/master/0278-first-bad-version) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/avakamitesh/c-c-library/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/avakamitesh/c-c-library/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/avakamitesh/c-c-library/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -497,4 +498,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/avakamitesh/c-c-library/tree/master/0141-linked-list-cycle) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/avakamitesh/c-c-library/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
